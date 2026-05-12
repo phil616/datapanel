@@ -1,0 +1,36 @@
+name: Feature request
+description: Propose a new operational workflow or component.
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Operational Problem
+      description: What operator workflow or diagnosis path does this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the desired behavior and mock data needs.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Overview
+        - Edge Nodes
+        - Security
+        - Deployments
+        - Traces
+        - Console
+        - Access
+        - Documentation
+        - Tooling
+    validations:
+      required: true
