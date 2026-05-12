@@ -20,7 +20,6 @@
 本项目启用：
 
 - GitHub CodeQL security-and-quality 查询
-- Dependabot npm 和 GitHub Actions 更新
 - `npm audit --omit=dev` 本地检查建议
 - 危险操作 typed confirmation 交互规范
 
